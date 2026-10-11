@@ -1,0 +1,89 @@
+export const SITE = {
+  name: "Damai Tumbuh Bersama",
+  tagline: "Turning Your Dreams Into Reality",
+  hashtag: "#TurningYourDreamsIntoReality",
+  phoneDisplay: "+62 813-1756-7800",
+  phoneHref: "+6281317567800",
+  email: "info@damaitumbuhbersama.com",
+  location: "Jakarta, Indonesia",
+};
+
+export const NAV_LINKS = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const SERVICES = [
+  {
+    icon: "🏗️",
+    title: "General Construction",
+    desc: "End-to-end construction of residential and commercial buildings, delivered on time and on budget.",
+  },
+  {
+    icon: "📐",
+    title: "Design & Build",
+    desc: "Integrated architecture and engineering so your vision moves seamlessly from concept to keys.",
+  },
+  {
+    icon: "🏢",
+    title: "Commercial Projects",
+    desc: "Offices, retail, and industrial spaces built to the highest standards of quality and safety.",
+  },
+  {
+    icon: "🔨",
+    title: "Renovation & Retrofit",
+    desc: "Modernize, expand, or restore existing structures with minimal disruption to your operations.",
+  },
+  {
+    icon: "🛣️",
+    title: "Infrastructure",
+    desc: "Roads, drainage, and site development executed by experienced civil engineering teams.",
+  },
+  {
+    icon: "🧰",
+    title: "Project Management",
+    desc: "Transparent planning, procurement, and supervision that keeps every stakeholder aligned.",
+  },
+];
+
+export const BENEFITS = [
+  {
+    icon: "✅",
+    title: "Proven Quality",
+    desc: "Rigorous quality control at every stage, backed by a workmanship guarantee.",
+  },
+  {
+    icon: "⏱️",
+    title: "On-Time Delivery",
+    desc: "Disciplined scheduling and reporting so your project finishes when promised.",
+  },
+  {
+    icon: "⛑️",
+    title: "Safety First",
+    desc: "Certified safety standards protect our crews, your site, and the community.",
+  },
+  {
+    icon: "💬",
+    title: "Transparent Pricing",
+    desc: "Clear, itemized quotes with no hidden costs or surprise change orders.",
+  },
+];
+
+export const PROJECTS = [
+  { title: "Green Valley Residence", category: "Residential", from: "from-sky-600", to: "to-sky-900" },
+  { title: "Central Business Tower", category: "Commercial", from: "from-ink", to: "to-neutral-700" },
+  { title: "Riverside Infrastructure", category: "Infrastructure", from: "from-emerald-600", to: "to-emerald-900" },
+  { title: "Harmony Family Home", category: "Residential", from: "from-amber-600", to: "to-amber-900" },
+  { title: "Metro Retail Plaza", category: "Commercial", from: "from-brand", to: "to-brand-dark" },
+  { title: "Industrial Warehouse Hub", category: "Industrial", from: "from-slate-600", to: "to-slate-900" },
+];
+
+export const STATS = [
+  { value: "150+", label: "Projects Completed" },
+  { value: "12+", label: "Years Experience" },
+  { value: "200+", label: "Happy Clients" },
+  { value: "50+", label: "Skilled Workers" },
+];
