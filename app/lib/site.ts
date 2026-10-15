@@ -18,32 +18,26 @@ export const NAV_LINKS = [
 
 export const SERVICES = [
   {
-    icon: "🏗️",
     title: "General Construction",
     desc: "End-to-end construction of residential and commercial buildings, delivered on time and on budget.",
   },
   {
-    icon: "📐",
     title: "Design & Build",
     desc: "Integrated architecture and engineering so your vision moves seamlessly from concept to keys.",
   },
   {
-    icon: "🏢",
     title: "Commercial Projects",
     desc: "Offices, retail, and industrial spaces built to the highest standards of quality and safety.",
   },
   {
-    icon: "🔨",
     title: "Renovation & Retrofit",
     desc: "Modernize, expand, or restore existing structures with minimal disruption to your operations.",
   },
   {
-    icon: "🛣️",
     title: "Infrastructure",
     desc: "Roads, drainage, and site development executed by experienced civil engineering teams.",
   },
   {
-    icon: "🧰",
     title: "Project Management",
     desc: "Transparent planning, procurement, and supervision that keeps every stakeholder aligned.",
   },
@@ -51,22 +45,18 @@ export const SERVICES = [
 
 export const BENEFITS = [
   {
-    icon: "✅",
     title: "Proven Quality",
     desc: "Rigorous quality control at every stage, backed by a workmanship guarantee.",
   },
   {
-    icon: "⏱️",
     title: "On-Time Delivery",
     desc: "Disciplined scheduling and reporting so your project finishes when promised.",
   },
   {
-    icon: "⛑️",
     title: "Safety First",
     desc: "Certified safety standards protect our crews, your site, and the community.",
   },
   {
-    icon: "💬",
     title: "Transparent Pricing",
     desc: "Clear, itemized quotes with no hidden costs or surprise change orders.",
   },

@@ -27,9 +27,6 @@ export function Benefits() {
               key={benefit.title}
               className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur transition-colors hover:border-brand/40"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand text-2xl">
-                {benefit.icon}
-              </div>
               <h3 className="mt-4 font-display text-lg font-bold uppercase tracking-tight">
                 {benefit.title}
               </h3>

@@ -23,9 +23,6 @@ export function Services() {
               key={service.title}
               className="group rounded-2xl border border-ink/10 bg-white p-6 transition-all hover:-translate-y-1 hover:border-brand/30 hover:shadow-lg"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand/10 text-2xl transition-colors group-hover:bg-brand/20">
-                {service.icon}
-              </div>
               <h3 className="mt-4 font-display text-lg font-bold uppercase tracking-tight text-ink">
                 {service.title}
               </h3>

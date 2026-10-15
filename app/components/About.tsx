@@ -15,13 +15,11 @@ export function About() {
         <div className="order-2 lg:order-1">
           <div className="grid grid-cols-2 gap-4">
             <div className="flex aspect-square flex-col justify-end rounded-2xl bg-gradient-to-br from-brand to-brand-dark p-5 text-white">
-              <span className="text-3xl">🏗️</span>
               <p className="mt-3 font-display text-lg font-bold uppercase leading-tight">
                 Quality Craftsmanship
               </p>
             </div>
             <div className="mt-8 flex aspect-square flex-col justify-end rounded-2xl bg-gradient-to-br from-ink to-neutral-700 p-5 text-white">
-              <span className="text-3xl">👷</span>
               <p className="mt-3 font-display text-lg font-bold uppercase leading-tight">
                 Expert Team
               </p>

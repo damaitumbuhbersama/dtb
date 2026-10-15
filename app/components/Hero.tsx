@@ -1,13 +1,5 @@
 import { SITE, STATS } from "../lib/site";
 
-const SAFETY_ICONS = [
-  { label: "Safety gloves", emoji: "🧤" },
-  { label: "Safety boots", emoji: "🥾" },
-  { label: "High-visibility vest", emoji: "🦺" },
-  { label: "Hard hat", emoji: "⛑️" },
-  { label: "First aid", emoji: "➕" },
-];
-
 export function Hero() {
   return (
     <section id="home" className="relative overflow-hidden bg-white">
@@ -24,7 +16,7 @@ export function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-14 lg:grid-cols-2 lg:pt-20">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full bg-brand/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand">
-            🏗️ Trusted Construction Partner
+            Trusted Construction Partner
           </span>
 
           <h1 className="mt-5 font-display font-bold uppercase leading-[0.95] tracking-tight">
@@ -56,24 +48,6 @@ export function Hero() {
             </a>
           </div>
 
-          {/* safety badges */}
-          <div className="mt-8">
-            <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-ink/40">
-              Certified safety standards
-            </p>
-            <ul className="flex flex-wrap gap-2" aria-label="Site safety equipment">
-              {SAFETY_ICONS.map((icon) => (
-                <li
-                  key={icon.label}
-                  title={icon.label}
-                  className="flex h-9 w-9 items-center justify-center rounded-full bg-sky-600 text-base shadow-sm"
-                >
-                  <span aria-hidden>{icon.emoji}</span>
-                  <span className="sr-only">{icon.label}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
         {/* visual card */}
