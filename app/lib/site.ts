@@ -63,7 +63,17 @@ export const BENEFITS = [
 ];
 
 export const PROJECTS = [
-  { title: "Green Valley Residence", category: "Residential", from: "from-sky-600", to: "to-sky-900" },
+  { title: "Green Valley Residence", 
+    category: "Residential", 
+    from: "from-sky-600", 
+    to: "to-sky-900", 
+    image: "/01.jpeg",   // file in public/projects/
+    location: "Jakarta Selatan",
+    year: "2023",
+    scope: "Design & Build",
+    description:
+      "A modern 3-story family home with sustainable materials and natural lighting throughout.",
+  },
   { title: "Central Business Tower", category: "Commercial", from: "from-ink", to: "to-neutral-700" },
   { title: "Riverside Infrastructure", category: "Infrastructure", from: "from-emerald-600", to: "to-emerald-900" },
   { title: "Harmony Family Home", category: "Residential", from: "from-amber-600", to: "to-amber-900" },

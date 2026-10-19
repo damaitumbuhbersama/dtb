@@ -1,6 +1,12 @@
+"use client";
+
+import { useState } from "react";
 import { PROJECTS } from "../lib/site";
+import { ProjectModal } from "./ProjectModal";
 
 export function Projects() {
+  const [selected, setSelected] = useState<(typeof PROJECTS)[number] | null>(null);
+
   return (
     <section id="projects" className="bg-neutral-50 py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
@@ -27,9 +33,10 @@ export function Projects() {
 
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {PROJECTS.map((project) => (
-            <a
+            <button
               key={project.title}
-              href="#contact"
+              type="button"
+              onClick={() => setSelected(project)}
               className={`group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-2xl bg-gradient-to-br ${project.from} ${project.to} p-6 text-white shadow-sm transition-transform hover:-translate-y-1`}
             >
               <div
@@ -47,9 +54,11 @@ export function Projects() {
                   View details →
                 </span>
               </div>
-            </a>
+            </button>
           ))}
         </div>
+
+        <ProjectModal project={selected} onClose={() => setSelected(null)} />
       </div>
     </section>
   );
