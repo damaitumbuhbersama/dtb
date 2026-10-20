@@ -31,13 +31,13 @@ export function Projects() {
           </a>
         </div>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 flex flex-wrap justify-center gap-5">
           {PROJECTS.map((project) => (
             <button
               key={project.title}
               type="button"
               onClick={() => setSelected(project)}
-              className={`group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-2xl bg-gradient-to-br ${project.from} ${project.to} p-6 text-white shadow-sm transition-transform hover:-translate-y-1`}
+              className={`group relative flex aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-2xl bg-gradient-to-br ${project.from} ${project.to} p-6 text-white shadow-sm transition-transform hover:-translate-y-1 sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.834rem)]`}
             >
               <div
                 aria-hidden
