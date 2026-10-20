@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { PROJECTS } from "../lib/site";
 import { ProjectModal } from "./ProjectModal";
 
@@ -37,11 +38,17 @@ export function Projects() {
               key={project.title}
               type="button"
               onClick={() => setSelected(project)}
-              className={`group relative flex aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-2xl bg-gradient-to-br ${project.from} ${project.to} p-6 text-white shadow-sm transition-transform hover:-translate-y-1 sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.834rem)]`}
+              className="group relative flex aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-2xl p-6 text-white shadow-sm transition-transform hover:-translate-y-1 sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.834rem)]"
             >
+              <Image
+                src={project.image}
+                alt={project.title}
+                fill
+                className="object-cover transition-transform duration-300 group-hover:scale-105"
+              />
               <div
                 aria-hidden
-                className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"
+                className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10"
               />
               <div className="relative">
                 <span className="inline-flex rounded-full bg-white/20 px-3 py-1 text-xs font-semibold uppercase tracking-wider backdrop-blur">

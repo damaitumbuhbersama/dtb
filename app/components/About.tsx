@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SITE } from "../lib/site";
 
 const POINTS = [
@@ -14,13 +15,27 @@ export function About() {
         {/* visual */}
         <div className="order-2 lg:order-1">
           <div className="grid grid-cols-2 gap-4">
-            <div className="flex aspect-square flex-col justify-end rounded-2xl bg-gradient-to-br from-brand to-brand-dark p-5 text-white">
-              <p className="mt-3 font-display text-lg font-bold uppercase leading-tight">
+            <div className="relative flex aspect-square flex-col justify-end overflow-hidden rounded-2xl p-5 text-white">
+              <Image
+                src="/about-img-2.jpeg"
+                alt="Quality Craftsmanship"
+                fill
+                className="object-cover"
+              />
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10" />
+              <p className="relative mt-3 font-display text-lg font-bold uppercase leading-tight">
                 Quality Craftsmanship
               </p>
             </div>
-            <div className="mt-8 flex aspect-square flex-col justify-end rounded-2xl bg-gradient-to-br from-ink to-neutral-700 p-5 text-white">
-              <p className="mt-3 font-display text-lg font-bold uppercase leading-tight">
+            <div className="relative mt-8 flex aspect-square flex-col justify-end overflow-hidden rounded-2xl p-5 text-white">
+              <Image
+                src="/about-img-1.jpeg"
+                alt="Expert Team"
+                fill
+                className="object-cover"
+              />
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10" />
+              <p className="relative mt-3 font-display text-lg font-bold uppercase leading-tight">
                 Expert Team
               </p>
             </div>
