@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SITE } from "../lib/site";
 
 const POINTS = [
@@ -14,13 +15,27 @@ export function About() {
         {/* visual */}
         <div className="order-2 lg:order-1">
           <div className="grid grid-cols-2 gap-4">
-            <div className="flex aspect-square flex-col justify-end rounded-2xl bg-gradient-to-br from-brand to-brand-dark p-5 text-white">
-              <p className="mt-3 font-display text-lg font-bold uppercase leading-tight">
+            <div className="relative flex aspect-square flex-col justify-end overflow-hidden rounded-2xl p-5 text-white">
+              <Image
+                src="/about-img-2.jpeg"
+                alt="Quality Craftsmanship"
+                fill
+                className="object-cover"
+              />
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10" />
+              <p className="relative mt-3 font-display text-lg font-bold uppercase leading-tight">
                 Quality Craftsmanship
               </p>
             </div>
-            <div className="mt-8 flex aspect-square flex-col justify-end rounded-2xl bg-gradient-to-br from-ink to-neutral-700 p-5 text-white">
-              <p className="mt-3 font-display text-lg font-bold uppercase leading-tight">
+            <div className="relative mt-8 flex aspect-square flex-col justify-end overflow-hidden rounded-2xl p-5 text-white">
+              <Image
+                src="/about-img-1.jpeg"
+                alt="Expert Team"
+                fill
+                className="object-cover"
+              />
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10" />
+              <p className="relative mt-3 font-display text-lg font-bold uppercase leading-tight">
                 Expert Team
               </p>
             </div>
@@ -36,15 +51,19 @@ export function About() {
             Building dreams into reality, together
           </h2>
           <p className="mt-5 leading-relaxed text-ink/60">
-            {SITE.name} is a full-service construction company committed to
-            delivering projects that stand the test of time. From the first
-            blueprint to the final handover, we combine skilled craftsmanship,
-            modern methods, and uncompromising safety.
+            {SITE.name} was founded in 2025, built on construction experience
+            dating back to 1996. Over more than 29 years, we have developed
+            strong capabilities across a wide range of construction work,
+            making us a reliable partner for projects that are high-quality,
+            safe, and built for long-term value.
           </p>
           <p className="mt-4 leading-relaxed text-ink/60">
-            Our name means &ldquo;Peaceful Growth Together&rdquo; — and that&apos;s
-            exactly how we partner with every client: openly, reliably, and with
-            your goals at the center.
+            Our experience spans multiple sectors, including offices,
+            warehouses, hospitality, industrial facilities, farms, and golf
+            courses. With a focus on quality, professionalism, and client
+            satisfaction, we are committed to being a trusted partner in
+            delivering every project on time, efficiently, and to the
+            highest standards.
           </p>
 
           <ul className="mt-7 grid gap-3 sm:grid-cols-2">

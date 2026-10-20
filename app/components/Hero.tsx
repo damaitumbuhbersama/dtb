@@ -29,7 +29,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 max-w-md text-base leading-relaxed text-ink/60 sm:text-lg">
-            {SITE.name} delivers reliable, high-quality construction — from
+            {SITE.name} delivers reliable, high-quality construction, from
             homes to commercial landmarks. {SITE.tagline}.
           </p>
 
@@ -59,7 +59,7 @@ export function Hero() {
             />
             <div className="relative">
               <span className="font-display text-sm font-semibold uppercase tracking-[0.3em] text-white/50">
-                Since 2012
+                Since 2025
               </span>
               <p className="mt-4 font-display text-3xl font-bold uppercase leading-tight text-white">
                 Built on trust,<br />
