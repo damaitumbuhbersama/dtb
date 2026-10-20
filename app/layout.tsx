@@ -16,7 +16,7 @@ const oswald = Oswald({
 });
 
 export const metadata: Metadata = {
-  title: "Damai Tumbuh Bersama — Construction Company",
+  title: "Damai Tumbuh Bersama | Construction Company",
   description:
     "Damai Tumbuh Bersama is a full-service construction company delivering homes, commercial buildings, and infrastructure. Turning Your Dreams Into Reality.",
 };

@@ -13,7 +13,7 @@ export function Footer() {
               <Logo light />
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/60">
-              {SITE.name} — a full-service construction company turning your
+              {SITE.name} is a full-service construction company turning your
               dreams into reality with quality, safety, and trust.
             </p>
             <p className="mt-5 font-display text-base font-semibold italic tracking-tight text-brand">

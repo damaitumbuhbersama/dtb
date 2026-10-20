@@ -12,8 +12,8 @@ export function Services() {
             Our construction services
           </h2>
           <p className="mt-4 leading-relaxed text-ink/60">
-            A complete range of services to take your project from the ground up
-            — or to transform what already exists.
+            A complete range of services to take your project from the ground up,
+            or to transform what already exists.
           </p>
         </div>
 

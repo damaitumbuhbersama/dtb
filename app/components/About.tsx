@@ -36,15 +36,19 @@ export function About() {
             Building dreams into reality, together
           </h2>
           <p className="mt-5 leading-relaxed text-ink/60">
-            {SITE.name} is a full-service construction company committed to
-            delivering projects that stand the test of time. From the first
-            blueprint to the final handover, we combine skilled craftsmanship,
-            modern methods, and uncompromising safety.
+            {SITE.name} was founded in 2025, built on construction experience
+            dating back to 1996. Over more than 29 years, we have developed
+            strong capabilities across a wide range of construction work,
+            making us a reliable partner for projects that are high-quality,
+            safe, and built for long-term value.
           </p>
           <p className="mt-4 leading-relaxed text-ink/60">
-            Our name means &ldquo;Peaceful Growth Together&rdquo; — and that&apos;s
-            exactly how we partner with every client: openly, reliably, and with
-            your goals at the center.
+            Our experience spans multiple sectors, including offices,
+            warehouses, hospitality, industrial facilities, farms, and golf
+            courses. With a focus on quality, professionalism, and client
+            satisfaction, we are committed to being a trusted partner in
+            delivering every project on time, efficiently, and to the
+            highest standards.
           </p>
 
           <ul className="mt-7 grid gap-3 sm:grid-cols-2">
