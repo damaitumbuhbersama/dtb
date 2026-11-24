@@ -82,8 +82,6 @@ export const PROJECTS = [
     location: "Bogor",
     year: "2023",
     scope: "Design & Build",
-    description:
-      "A modern 3-story family home with sustainable materials and natural lighting throughout.",
   },
   { title: "Gudang RPX, Medan", 
     category: "Residential", 
@@ -93,8 +91,6 @@ export const PROJECTS = [
     location: "Medan",
     year: "2023",
     scope: "Design & Build",
-    description:
-      "A modern 3-story family home with sustainable materials and natural lighting throughout.",
   },
   { title: "Gudang RPX, Bandara Soekarno-Hatta", 
     category: "Residential", 
@@ -104,8 +100,6 @@ export const PROJECTS = [
     location: "Bandara Soekarno-Hatta",
     year: "2023",
     scope: "Design & Build",
-    description:
-      "A modern 3-story family home with sustainable materials and natural lighting throughout.",
   },
   { title: "Grand Office Cargill", 
     category: "Residential", 
@@ -115,8 +109,6 @@ export const PROJECTS = [
     location: "Palembang",
     year: "2023",
     scope: "Design & Build",
-    description:
-      "A modern 3-story family home with sustainable materials and natural lighting throughout.",
   },
 ];
 

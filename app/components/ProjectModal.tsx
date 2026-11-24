@@ -67,9 +67,6 @@ export function ProjectModal({
 					>
 						{project.title}
 					</h3>
-					<p className="mt-3 leading-relaxed text-ink/60">
-						{project.description}
-					</p>
 					<dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
 						<div>
 							<dt className="text-ink/40">Location</dt>
