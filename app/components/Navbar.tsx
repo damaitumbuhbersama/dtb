@@ -24,62 +24,64 @@ export function Navbar() {
   }, [open]);
 
   return (
-    <header
-      className={`sticky top-0 z-50 w-full transition-shadow ${
-        scrolled ? "bg-white/95 shadow-sm backdrop-blur" : "bg-white"
-      }`}
-    >
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5 sm:px-8">
-        <Logo />
+    <header className="sticky top-0 z-50 w-full">
+      <div
+        className={`transition-shadow ${
+          scrolled ? "bg-white/95 shadow-sm backdrop-blur" : "bg-white"
+        }`}
+      >
+        <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5 sm:px-8">
+          <Logo />
 
-        {/* Desktop links */}
-        <ul className="hidden items-center gap-8 md:flex">
-          {NAV_LINKS.map((link) => (
-            <li key={link.href}>
-              <a
-                href={link.href}
-                className="text-sm font-semibold text-ink/70 transition-colors hover:text-brand"
-              >
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+          {/* Desktop links */}
+          <ul className="hidden items-center gap-8 md:flex">
+            {NAV_LINKS.map((link) => (
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  className="text-sm font-semibold text-ink/70 transition-colors hover:text-brand"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
 
-        <a
-          href="#contact"
-          className="hidden rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark md:inline-flex"
-        >
-          Get a Quote
-        </a>
+          <a
+            href="#contact"
+            className="hidden rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark md:inline-flex"
+          >
+            Get a Quote
+          </a>
 
-        {/* Mobile toggle */}
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          aria-label={open ? "Close menu" : "Open menu"}
-          aria-expanded={open}
-          className="relative z-50 flex h-10 w-10 items-center justify-center rounded-lg text-ink md:hidden"
-        >
-          <div className="flex w-6 flex-col gap-1.5">
-            <span
-              className={`h-0.5 w-full bg-current transition-transform ${
-                open ? "translate-y-2 rotate-45" : ""
-              }`}
-            />
-            <span
-              className={`h-0.5 w-full bg-current transition-opacity ${
-                open ? "opacity-0" : ""
-              }`}
-            />
-            <span
-              className={`h-0.5 w-full bg-current transition-transform ${
-                open ? "-translate-y-2 -rotate-45" : ""
-              }`}
-            />
-          </div>
-        </button>
-      </nav>
+          {/* Mobile toggle */}
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            className="relative z-50 flex h-10 w-10 items-center justify-center rounded-lg text-ink md:hidden"
+          >
+            <div className="flex w-6 flex-col gap-1.5">
+              <span
+                className={`h-0.5 w-full bg-current transition-transform ${
+                  open ? "translate-y-2 rotate-45" : ""
+                }`}
+              />
+              <span
+                className={`h-0.5 w-full bg-current transition-opacity ${
+                  open ? "opacity-0" : ""
+                }`}
+              />
+              <span
+                className={`h-0.5 w-full bg-current transition-transform ${
+                  open ? "-translate-y-2 -rotate-45" : ""
+                }`}
+              />
+            </div>
+          </button>
+        </nav>
+      </div>
 
       {/* Mobile menu */}
       <div
