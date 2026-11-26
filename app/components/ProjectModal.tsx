@@ -3,15 +3,18 @@
 import Image from "next/image";
 import { PROJECTS } from "../lib/site";
 import { useEffect } from "react";
+import { useLanguage } from "../lib/i18n/LanguageProvider";
 
 type Project = (typeof PROJECTS)[number];
 
 export function ProjectModal({
 	project, onClose
 }: {
-	project: Project | null; 
+	project: Project | null;
 	onClose: () => void;
 }) {
+	const { t } = useLanguage();
+
 	useEffect(() => {
 		if (!project) return;
 		document.body.style.overflow = "hidden";
@@ -50,7 +53,7 @@ export function ProjectModal({
 					<button
 						type="button"
 						onClick={onClose}
-						aria-label="Close"
+						aria-label={t.projectModal.close}
 						className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/40 text-white"
 					>
 						✕
@@ -59,7 +62,7 @@ export function ProjectModal({
 
 				<div className="p-6">
 					<span className="text-xs font-semibold uppercase tracking-wider text-brand">
-						{project.category}
+						{t.projectTypes[project.type]}
 					</span>
 					<h3
 						id="project-modal-title"
@@ -67,17 +70,22 @@ export function ProjectModal({
 					>
 						{project.title}
 					</h3>
+					{project.description && (
+						<p className="mt-3 text-sm leading-relaxed text-ink/60">
+							{project.description}
+						</p>
+					)}
 					<dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
 						<div>
-							<dt className="text-ink/40">Location</dt>
+							<dt className="text-ink/40">{t.projectModal.location}</dt>
 							<dd className="font-semibold text-ink">{project.location}</dd>
 						</div>
 						<div>
-							<dt className="text-ink/40">Year</dt>
+							<dt className="text-ink/40">{t.projectModal.year}</dt>
 							<dd className="font-semibold text-ink">{project.year}</dd>
 						</div>
 						<div>
-							<dt className="text-ink/40">Scope</dt>
+							<dt className="text-ink/40">{t.projectModal.scope}</dt>
 							<dd className="font-semibold text-ink">{project.scope}</dd>
 						</div>
 					</dl>

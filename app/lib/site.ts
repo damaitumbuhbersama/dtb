@@ -1,3 +1,5 @@
+import type { ProjectTypeId } from "./i18n/dictionaries";
+
 export const SITE = {
   name: "Damai Tumbuh Bersama",
   tagline: "Turning Your Dreams Into Reality",
@@ -9,110 +11,91 @@ export const SITE = {
 };
 
 export const NAV_LINKS = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
-];
+  { key: "home", href: "#home" },
+  { key: "about", href: "#about" },
+  { key: "services", href: "#services" },
+  { key: "projects", href: "#projects" },
+  { key: "contact", href: "#contact" },
+] as const;
 
-export const SERVICES = [
-  {
-    title: "General Construction",
-    desc: "End-to-end construction of residential and commercial buildings, delivered on time and on budget.",
-  },
-  {
-    title: "Design & Build",
-    desc: "Integrated architecture and engineering so your vision moves seamlessly from concept to keys.",
-  },
-  {
-    title: "Commercial Projects",
-    desc: "Offices, retail, and industrial spaces built to the highest standards of quality and safety.",
-  },
-  {
-    title: "Renovation & Retrofit",
-    desc: "Modernize, expand, or restore existing structures with minimal disruption to your operations.",
-  },
-  {
-    title: "Infrastructure",
-    desc: "Roads, drainage, and site development executed by experienced civil engineering teams.",
-  },
-  {
-    title: "Project Management",
-    desc: "Transparent planning, procurement, and supervision that keeps every stakeholder aligned.",
-  },
-];
-
-export const BENEFITS = [
-  {
-    title: "Proven Quality",
-    desc: "Rigorous quality control at every stage, backed by a workmanship guarantee.",
-  },
-  {
-    title: "On-Time Delivery",
-    desc: "Disciplined scheduling and reporting so your project finishes when promised.",
-  },
-  {
-    title: "Safety First",
-    desc: "Certified safety standards protect our crews, your site, and the community.",
-  },
-  {
-    title: "Transparent Pricing",
-    desc: "Clear, itemized quotes with no hidden costs or surprise change orders.",
-  },
+export const PROJECT_TYPES: ProjectTypeId[] = [
+  "gedung",
+  "rumah-tinggal",
+  "cut-fill",
+  "cart-path",
 ];
 
 export const PROJECTS = [
-  { title: "Kantor RPX, Balikpapan", 
-    category: "Residential", 
-    from: "from-sky-600", 
-    to: "to-sky-900", 
-    image: "/01.jpeg",   // file in public/projects/
+  {
+    title: "RPX Medan",
+    type: "gedung" as ProjectTypeId,
+    from: "from-emerald-600",
+    to: "to-emerald-900",
+    image: "/01.jpeg",
+    location: "Medan",
+    year: "2023",
+    scope: "Design & Build",
+  },
+  {
+    title: "RPX Soetta",
+    type: "gedung" as ProjectTypeId,
+    from: "from-amber-600",
+    to: "to-amber-900",
+    image: "/01.jpeg",
+    location: "Bandara Soekarno-Hatta",
+    year: "2023",
+    scope: "Design & Build",
+  },
+  {
+    title: "Kantor RPX, Balikpapan",
+    type: "gedung" as ProjectTypeId,
+    from: "from-sky-600",
+    to: "to-sky-900",
+    image: "/01.jpeg",
     location: "Balikpapan",
     year: "2023",
     scope: "Design & Build",
     description:
       "A modern 3-story family home with sustainable materials and natural lighting throughout.",
   },
-  { title: "Farm Quality Gold Fish", 
-    category: "Residential", 
-    from: "from-ink", 
-    to: "to-neutral-700", 
-    image: "/01.jpeg",
-    location: "Bogor",
-    year: "2023",
-    scope: "Design & Build",
-  },
-  { title: "Gudang RPX, Medan", 
-    category: "Residential", 
-    from: "from-emerald-600", 
-    to: "to-emerald-900", 
-    image: "/01.jpeg",
-    location: "Medan",
-    year: "2023",
-    scope: "Design & Build",
-  },
-  { title: "Gudang RPX, Bandara Soekarno-Hatta", 
-    category: "Residential", 
-    from: "from-amber-600", 
-    to: "to-amber-900", 
-    image: "/01.jpeg",
-    location: "Bandara Soekarno-Hatta",
-    year: "2023",
-    scope: "Design & Build",
-  },
-  { title: "Grand Office Cargill", 
-    category: "Residential", 
-    from: "from-brand", 
-    to: "to-brand-dark", 
+  {
+    title: "Grand Office Cargill",
+    type: "gedung" as ProjectTypeId,
+    from: "from-brand",
+    to: "to-brand-dark",
     image: "/01.jpeg",
     location: "Palembang",
     year: "2023",
     scope: "Design & Build",
   },
-];
-
-export const STATS = [
-  { value: "13", label: "Projects Completed" },
-  { value: "29", label: "Years Experience" },
+  {
+    title: "Rumah di Bogor",
+    type: "rumah-tinggal" as ProjectTypeId,
+    from: "from-ink",
+    to: "to-neutral-700",
+    image: "/01.jpeg",
+    location: "Bogor",
+    year: "2023",
+    scope: "Design & Build",
+  },
+  {
+    title: "Cut & Fill — Site Development",
+    type: "cut-fill" as ProjectTypeId,
+    from: "from-stone-600",
+    to: "to-stone-900",
+    image: "/01.jpeg",
+    location: "Jakarta",
+    year: "2023",
+    scope: "Site Development",
+  },
+  {
+    title: "Cart Path – The Manor Golf & Estate",
+    type: "cart-path" as ProjectTypeId,
+    from: "from-lime-700",
+    to: "to-lime-900",
+    image: "/01.jpeg",
+    location: "The Manor Golf & Estate",
+    year: "2023",
+    scope: "Design & Build",
+  },
 ];

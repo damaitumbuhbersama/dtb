@@ -3,10 +3,12 @@
 import { useEffect, useState } from "react";
 import { Logo } from "./Logo";
 import { NAV_LINKS, SITE } from "../lib/site";
+import { useLanguage } from "../lib/i18n/LanguageProvider";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const { locale, setLocale, t } = useLanguage();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -22,6 +24,23 @@ export function Navbar() {
       document.body.style.overflow = "";
     };
   }, [open]);
+
+  const languageSwitcher = (
+    <div className="flex items-center gap-1 rounded-full border border-ink/15 p-1 text-xs font-semibold">
+      {(["en", "id"] as const).map((loc) => (
+        <button
+          key={loc}
+          type="button"
+          onClick={() => setLocale(loc)}
+          className={`rounded-full px-2.5 py-1 uppercase transition-colors ${
+            locale === loc ? "bg-brand text-white" : "text-ink/60 hover:text-ink"
+          }`}
+        >
+          {loc}
+        </button>
+      ))}
+    </div>
+  );
 
   return (
     <header className="sticky top-0 z-50 w-full">
@@ -41,18 +60,21 @@ export function Navbar() {
                   href={link.href}
                   className="text-sm font-semibold text-ink/70 transition-colors hover:text-brand"
                 >
-                  {link.label}
+                  {t.nav[link.key]}
                 </a>
               </li>
             ))}
           </ul>
 
-          <a
-            href="#contact"
-            className="hidden rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark md:inline-flex"
-          >
-            Get a Quote
-          </a>
+          <div className="hidden items-center gap-4 md:flex">
+            {languageSwitcher}
+            <a
+              href="#contact"
+              className="rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
+            >
+              {t.nav.getQuote}
+            </a>
+          </div>
 
           {/* Mobile toggle */}
           <button
@@ -97,18 +119,19 @@ export function Navbar() {
                 onClick={() => setOpen(false)}
                 className="block rounded-lg px-3 py-3.5 text-lg font-semibold text-ink transition-colors hover:bg-ink/5 hover:text-brand"
               >
-                {link.label}
+                {t.nav[link.key]}
               </a>
             </li>
           ))}
         </ul>
         <div className="px-5">
+          <div className="flex justify-center">{languageSwitcher}</div>
           <a
             href="#contact"
             onClick={() => setOpen(false)}
-            className="mt-2 flex items-center justify-center rounded-full bg-brand px-5 py-3.5 text-base font-semibold text-white"
+            className="mt-4 flex items-center justify-center rounded-full bg-brand px-5 py-3.5 text-base font-semibold text-white"
           >
-            Get a Quote
+            {t.nav.getQuote}
           </a>
           <a
             href={`tel:${SITE.phoneHref}`}

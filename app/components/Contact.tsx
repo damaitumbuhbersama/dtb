@@ -1,6 +1,11 @@
+"use client";
+
 import { SITE } from "../lib/site";
+import { useLanguage } from "../lib/i18n/LanguageProvider";
 
 export function Contact() {
+  const { t } = useLanguage();
+
   return (
     <section id="contact" className="bg-white py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
@@ -12,11 +17,10 @@ export function Contact() {
           <div className="relative grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
               <h2 className="font-display text-3xl font-bold uppercase leading-tight text-white sm:text-4xl">
-                Ready to build<br />your future?
+                {t.contact.title}
               </h2>
               <p className="mt-4 max-w-md leading-relaxed text-white/80">
-                Tell us about your project and get a free, no-obligation quote
-                from our team. Let&apos;s turn your dreams into reality.
+                {t.contact.description}
               </p>
             </div>
 
@@ -30,7 +34,7 @@ export function Contact() {
                 </span>
                 <span>
                   <span className="block text-xs uppercase tracking-wider text-white/60">
-                    Call us
+                    {t.contact.callUs}
                   </span>
                   <span className="font-semibold">{SITE.phoneDisplay}</span>
                 </span>
@@ -44,7 +48,7 @@ export function Contact() {
                 </span>
                 <span className="min-w-0">
                   <span className="block text-xs uppercase tracking-wider text-white/60">
-                    Email us
+                    {t.contact.emailUs}
                   </span>
                   <span className="block break-all font-semibold">
                     {SITE.email}
