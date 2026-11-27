@@ -29,9 +29,6 @@ export function Contact() {
                 href={`tel:${SITE.phoneHref}`}
                 className="flex items-center gap-3 text-white"
               >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/20 text-lg">
-                  📞
-                </span>
                 <span>
                   <span className="block text-xs uppercase tracking-wider text-white/60">
                     {t.contact.callUs}
@@ -43,9 +40,6 @@ export function Contact() {
                 href={`mailto:${SITE.email}`}
                 className="flex items-center gap-3 text-white"
               >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/20 text-lg">
-                  ✉️
-                </span>
                 <span className="min-w-0">
                   <span className="block text-xs uppercase tracking-wider text-white/60">
                     {t.contact.emailUs}
