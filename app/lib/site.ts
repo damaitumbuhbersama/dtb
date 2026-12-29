@@ -51,7 +51,7 @@ export const PROJECTS = [
     type: "gedung" as ProjectTypeId,
     from: "from-sky-600",
     to: "to-sky-900",
-    image: "/RPX Balikpapan.jpg",
+    image: "/RPX Balikpapan.JPG",
     location: "Balikpapan",
     year: "2023",
     scope: "Design & Build",
@@ -79,7 +79,7 @@ export const PROJECTS = [
     scope: "Design & Build",
   },
   {
-    title: "Cut & Fill — Site Development",
+    title: "Cut & Fill",
     type: "cut-fill" as ProjectTypeId,
     from: "from-stone-600",
     to: "to-stone-900",
