@@ -69,16 +69,6 @@ export const PROJECTS = [
     scope: "Design & Build",
   },
   {
-    title: "Rumah di Bogor",
-    type: "rumah-tinggal" as ProjectTypeId,
-    from: "from-ink",
-    to: "to-neutral-700",
-    image: "/01.jpeg",
-    location: "Bogor",
-    year: "2023",
-    scope: "Design & Build",
-  },
-  {
     title: "Cut & Fill",
     type: "cut-fill" as ProjectTypeId,
     from: "from-stone-600",
