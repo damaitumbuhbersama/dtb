@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { PROJECTS } from "../lib/site";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useLanguage } from "../lib/i18n/LanguageProvider";
 
 type Project = (typeof PROJECTS)[number];
@@ -14,11 +14,25 @@ export function ProjectModal({
 	onClose: () => void;
 }) {
 	const { t } = useLanguage();
+	const [activeImage, setActiveImage] = useState(0);
+
+	useEffect(() => {
+		setActiveImage(0);
+	}, [project]);
 
 	useEffect(() => {
 		if (!project) return;
 		document.body.style.overflow = "hidden";
-		const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+		const images = project.images;
+		const onKey = (e: KeyboardEvent) => {
+			if (e.key === "Escape") onClose();
+			if (e.key === "ArrowRight") {
+				setActiveImage((i) => (i + 1) % images.length);
+			}
+			if (e.key === "ArrowLeft") {
+				setActiveImage((i) => (i - 1 + images.length) % images.length);
+			}
+		};
 		window.addEventListener("keydown", onKey);
 		return () => {
 			document.body.style.overflow = "";
@@ -27,6 +41,8 @@ export function ProjectModal({
 	}, [project, onClose]);
 
 	if (!project) return null;
+
+	const images = project.images;
 
 	return(
 		<div
@@ -42,14 +58,13 @@ export function ProjectModal({
 
 			<div className="relative z-10 w-full max-w-lg overflow-hidden rounded-2xl bg-white shadow-xl">
 				<div className={`relative aspect-[4/3] bg-gradient-to-br ${project.from} ${project.to}`}>
-					{project.image && (
-						<Image
-							src={project.image}
-							alt={project.title}
-							fill
-							className="object-cover"
-						/>
-					)}
+					<Image
+						key={images[activeImage]}
+						src={images[activeImage]}
+						alt={`${project.title} ${activeImage + 1}`}
+						fill
+						className="object-cover"
+					/>
 					<button
 						type="button"
 						onClick={onClose}
@@ -58,6 +73,41 @@ export function ProjectModal({
 					>
 						✕
 					</button>
+					{images.length > 1 && (
+						<>
+							<button
+								type="button"
+								onClick={() =>
+									setActiveImage((i) => (i - 1 + images.length) % images.length)
+								}
+								aria-label="Previous image"
+								className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-white"
+							>
+								‹
+							</button>
+							<button
+								type="button"
+								onClick={() => setActiveImage((i) => (i + 1) % images.length)}
+								aria-label="Next image"
+								className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-white"
+							>
+								›
+							</button>
+							<div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-1.5">
+								{images.map((img, i) => (
+									<button
+										key={img}
+										type="button"
+										onClick={() => setActiveImage(i)}
+										aria-label={`Show image ${i + 1}`}
+										className={`h-1.5 rounded-full transition-all ${
+											i === activeImage ? "w-5 bg-white" : "w-1.5 bg-white/50"
+										}`}
+									/>
+								))}
+							</div>
+						</>
+					)}
 				</div>
 
 				<div className="p-6">

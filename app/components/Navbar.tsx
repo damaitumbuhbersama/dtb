@@ -72,7 +72,7 @@ export function Navbar() {
               href="#contact"
               className="rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
             >
-              {t.nav.getQuote}
+              {t.nav.contactUs}
             </a>
           </div>
 
@@ -131,7 +131,7 @@ export function Navbar() {
             onClick={() => setOpen(false)}
             className="mt-4 flex items-center justify-center rounded-full bg-brand px-5 py-3.5 text-base font-semibold text-white"
           >
-            {t.nav.getQuote}
+            {t.nav.contactUs}
           </a>
           <a
             href={`tel:${SITE.phoneHref}`}

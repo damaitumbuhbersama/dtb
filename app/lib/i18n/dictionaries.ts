@@ -9,7 +9,7 @@ type Dictionary = {
     services: string;
     projects: string;
     contact: string;
-    getQuote: string;
+    contactUs: string;
   };
   hero: {
     badge: string;
@@ -85,7 +85,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       services: "Services",
       projects: "Projects",
       contact: "Contact",
-      getQuote: "Get a Quote",
+      contactUs: "Contact Us",
     },
     hero: {
       badge: "Trusted Construction Partner",
@@ -219,7 +219,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
       services: "Layanan",
       projects: "Proyek",
       contact: "Kontak",
-      getQuote: "Minta Penawaran",
+      contactUs: "Hubungi Kami",
     },
     hero: {
       badge: "Mitra Konstruksi Terpercaya",
@@ -321,7 +321,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
     projectTypes: {
       gedung: "Gedung",
       "rumah-tinggal": "Rumah Tinggal",
-      "cut-fill": "Cut n Fill",
+      "cut-fill": "Cut & Fill",
       "cart-path": "Cart Path",
     },
     projectModal: {

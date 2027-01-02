@@ -63,33 +63,51 @@ export function Projects() {
           ))}
         </div>
 
-        <div className="mt-8 flex flex-wrap justify-center gap-5">
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {visibleProjects.map((project) => (
             <button
               key={project.title}
               type="button"
               onClick={() => setSelected(project)}
-              className="group relative flex aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-2xl p-6 text-white shadow-sm transition-transform hover:-translate-y-1 sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.834rem)]"
+              className="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-2xl text-left text-white shadow-sm ring-1 ring-black/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
             >
               <Image
-                src={project.image}
+                src={project.images[0]}
                 alt={project.title}
                 fill
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
+                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div
                 aria-hidden
-                className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10"
+                className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"
               />
-              <div className="relative">
-                <span className="inline-flex rounded-full bg-white/20 px-3 py-1 text-xs font-semibold uppercase tracking-wider backdrop-blur">
+              <div className="relative p-6">
+                <span className="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider backdrop-blur">
                   {t.projectTypes[project.type]}
                 </span>
                 <h3 className="mt-3 font-display text-xl font-bold uppercase leading-tight">
                   {project.title}
                 </h3>
-                <span className="mt-2 inline-block text-sm text-white/0 transition-colors group-hover:text-white/90">
+                <p className="mt-1 text-sm text-white/70">
+                  {project.location} · {project.year}
+                </p>
+                <span className="mt-3 flex -translate-y-1 items-center gap-1.5 text-sm font-semibold text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
                   {t.projects.viewDetails}
+                  <svg
+                    aria-hidden
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5"
+                  >
+                    <path
+                      d="M3 8h10m0 0-4-4m4 4-4 4"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
                 </span>
               </div>
             </button>

@@ -19,7 +19,7 @@ export function Contact() {
               <h2 className="font-display text-3xl font-bold uppercase leading-tight text-white sm:text-4xl">
                 {t.contact.title}
               </h2>
-              <p className="mt-4 max-w-md leading-relaxed text-white/80">
+              <p className="mt-4 max-w-md leading-relaxed text-white">
                 {t.contact.description}
               </p>
             </div>
@@ -27,10 +27,10 @@ export function Contact() {
             <div className="mt-8 space-y-4">
               <a
                 href={`tel:${SITE.phoneHref}`}
-                className="flex items-center gap-3 text-white"
+                className="flex items-center gap-3 rounded text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 <span>
-                  <span className="block text-xs uppercase tracking-wider text-white/60">
+                  <span className="block text-xs font-semibold uppercase tracking-wider text-white">
                     {t.contact.callUs}
                   </span>
                   <span className="font-semibold">{SITE.phoneDisplay}</span>
@@ -38,10 +38,10 @@ export function Contact() {
               </a>
               <a
                 href={`mailto:${SITE.email}`}
-                className="flex items-center gap-3 text-white"
+                className="flex items-center gap-3 rounded text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 <span className="min-w-0">
-                  <span className="block text-xs uppercase tracking-wider text-white/60">
+                  <span className="block text-xs font-semibold uppercase tracking-wider text-white">
                     {t.contact.emailUs}
                   </span>
                   <span className="block break-all font-semibold">
